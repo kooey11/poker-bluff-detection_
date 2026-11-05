@@ -93,8 +93,3 @@ The pilot analysis and selection-bias table are reproduced with `python -m src.p
 | `presentation/` | Presentation outline |
 | `data/` | Raw, interim and processed data (not committed) |
 | `results/` | Generated tables, figures and predictions |
-
-## AI usage
-
-Code and documents in this repository were generated with Claude Code. See
-[docs/ai_usage.md](docs/ai_usage.md).
