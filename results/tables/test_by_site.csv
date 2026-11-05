@@ -1,0 +1,11 @@
+model,feature_set,site,n,bluff_share,roc_auc,roc_auc_low,roc_auc_high
+neural_network,3_add_betting_history,ABS,2268,0.2518,0.7084,0.682,0.7329
+neural_network,3_add_betting_history,FTP,1093,0.2589,0.6868,0.6523,0.7254
+neural_network,3_add_betting_history,ONG,628,0.3089,0.7117,0.6698,0.7589
+neural_network,3_add_betting_history,PS,2424,0.2776,0.7005,0.6782,0.7237
+neural_network,3_add_betting_history,PTY,1193,0.2666,0.696,0.6606,0.7312
+neural_network,4_add_board,ABS,2268,0.2518,0.7315,0.7042,0.756
+neural_network,4_add_board,FTP,1093,0.2589,0.6905,0.6551,0.7282
+neural_network,4_add_board,ONG,628,0.3089,0.7151,0.6711,0.7624
+neural_network,4_add_board,PS,2424,0.2776,0.7238,0.7004,0.7446
+neural_network,4_add_board,PTY,1193,0.2666,0.7246,0.6893,0.7578

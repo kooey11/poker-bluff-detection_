@@ -1,0 +1,25 @@
+labels,features,model,n_train,n_validation,bluff_share_train,validation_auc,auc_ci_low,auc_ci_high
+real labels,bet_to_pot,logistic,36550,7606,0.267,0.572,0.555,0.588
+real labels,bet_to_pot,random_forest,36550,7606,0.267,0.596,0.579,0.612
+real labels,river_situation_only,logistic,36550,7606,0.267,0.685,0.671,0.7
+real labels,river_situation_only,random_forest,36550,7606,0.267,0.696,0.682,0.71
+real labels,betting_history_only,logistic,36550,7606,0.267,0.624,0.61,0.638
+real labels,betting_history_only,random_forest,36550,7606,0.267,0.627,0.612,0.641
+real labels,board_only,logistic,36550,7606,0.267,0.564,0.55,0.579
+real labels,board_only,random_forest,36550,7606,0.267,0.569,0.554,0.584
+real labels,bet_situation_history,logistic,36550,7606,0.267,0.704,0.69,0.718
+real labels,bet_situation_history,random_forest,36550,7606,0.267,0.712,0.698,0.724
+real labels,all_features,logistic,36550,7606,0.267,0.714,0.7,0.727
+real labels,all_features,random_forest,36550,7606,0.267,0.717,0.704,0.73
+random hole cards,bet_to_pot,logistic,35398,7279,0.766,0.503,0.488,0.518
+random hole cards,bet_to_pot,random_forest,35398,7279,0.766,0.513,0.497,0.53
+random hole cards,river_situation_only,logistic,35398,7279,0.766,0.502,0.488,0.517
+random hole cards,river_situation_only,random_forest,35398,7279,0.766,0.499,0.484,0.514
+random hole cards,betting_history_only,logistic,35398,7279,0.766,0.51,0.495,0.526
+random hole cards,betting_history_only,random_forest,35398,7279,0.766,0.508,0.493,0.525
+random hole cards,board_only,logistic,35398,7279,0.766,0.59,0.577,0.605
+random hole cards,board_only,random_forest,35398,7279,0.766,0.603,0.59,0.618
+random hole cards,bet_situation_history,logistic,35398,7279,0.766,0.509,0.495,0.525
+random hole cards,bet_situation_history,random_forest,35398,7279,0.766,0.508,0.494,0.524
+random hole cards,all_features,logistic,35398,7279,0.766,0.59,0.576,0.604
+random hole cards,all_features,random_forest,35398,7279,0.766,0.6,0.587,0.613

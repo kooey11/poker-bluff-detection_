@@ -1,0 +1,10 @@
+{
+  "hidden_1": 128,
+  "hidden_2": 64,
+  "learning_rate": 0.0003,
+  "batch_size": 256,
+  "max_epochs": 100,
+  "patience": 8,
+  "n_inputs": 55,
+  "seed": 42
+}

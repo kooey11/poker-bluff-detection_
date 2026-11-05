@@ -1,0 +1,4 @@
+split,n_labeled,n_bluff,bluff_share,share_of_labeled,n_bettors,n_hands
+test,7606,2039.0,0.2681,0.1469,3818,7128
+train,36550,9754.0,0.2669,0.7061,16736,34260
+validation,7606,2038.0,0.2679,0.1469,3712,7173

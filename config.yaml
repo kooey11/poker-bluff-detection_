@@ -1,0 +1,49 @@
+# Central configuration. Every script reads this file; nothing is hardcoded.
+seed: 42
+
+data:
+  zenodo_record: "17136841"
+  zenodo_file: "poker-hand-histories.zip"
+  zenodo_size_bytes: 20289230983
+  zenodo_md5: "5a49377ab4ea30db3aa887c8e0ce580f"
+  raw_dir: "data/raw"
+  # Randomly chosen .phhs files per site/stake folder.
+  pilot_files_per_group: 2
+  # Equal counts per folder keep any one site or stake from dominating. This means
+  # the sample is balanced across folders, not proportional to real traffic.
+  final_files_per_group: 80
+  # Listed by HandHQ site code. IPN logs have no stack sizes (`inf`), so stack and all-in
+  # features cannot be computed. See docs/data_source.md.
+  exclude_sources: ["IPN"]
+  # Files used to choose thresholds. These must stay out of the final dataset.
+  pilot_file_list: "docs/pilot_files.csv"
+
+labels:
+  # Fixed on 2026-11-05 from poker reasoning and the pilot sample, before any model was
+  # trained. Do not change these based on model or test results.
+  # A scheme labels a bet as bluff if HS <= bluff_max and value if HS >= value_min.
+  primary: "chen_35_85"
+  chen_share: 0.30
+  schemes:
+    chen_35_85: {range: "chen", bluff_max: 0.35, value_min: 0.85}
+    chen_strict_25_90: {range: "chen", bluff_max: 0.25, value_min: 0.90}
+    chen_loose_50_80: {range: "chen", bluff_max: 0.50, value_min: 0.80}
+    uniform_35_85: {range: "uniform", bluff_max: 0.35, value_min: 0.85}
+
+splits:
+  train: 0.70
+  validation: 0.15
+  test: 0.15
+
+models:
+  # Chosen on validation data in Phases 3 and 4. Used unchanged in every experiment.
+  logistic: {C: 0.01, class_weight: null}
+  random_forest: {n_estimators: 300, max_depth: 24, min_samples_leaf: 5, class_weight: "balanced_subsample"}
+  neural_network: {hidden_1: 128, hidden_2: 64, learning_rate: 0.0003}
+
+experiments:
+  thresholds: [0.30, 0.40, 0.50, 0.60, 0.70]
+  # Feature sets repeated under alternative labels in Experiment D.
+  label_sensitivity_feature_sets: ["3_add_betting_history", "4_add_board"]
+  # The feature set the primary model is chosen from: no board features, because of the label control.
+  primary_feature_set: "3_add_betting_history"

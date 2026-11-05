@@ -1,0 +1,10 @@
+label__category,n,hs_uniform_p10,hs_uniform_median,hs_uniform_p90,hs_chen_median
+high_card,148,0.022,0.203,0.34,0.112
+pair,562,0.187,0.6,0.854,0.505
+two_pair,595,0.567,0.829,0.931,0.766
+straight,271,0.769,0.929,0.995,0.92
+trips,238,0.658,0.942,0.972,0.909
+flush,164,0.909,0.972,1.0,0.963
+full_house,183,0.886,0.979,0.998,0.973
+quads,14,0.999,1.0,1.0,1.0
+straight_flush,2,1.0,1.0,1.0,1.0

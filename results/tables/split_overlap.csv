@@ -1,0 +1,3 @@
+split,share_bettor_seen_in_train,share_hand_seen_in_train,share_table_seen_in_train
+split,0.0,0.0,0.8923
+split_hand_only,0.6381,0.0,0.9284

@@ -1,0 +1,4 @@
+model,threshold,accuracy,precision,recall,f1,roc_auc,pr_auc,tn,fp,fn,tp,roc_auc_low,roc_auc_high,roc_auc_minus_logistic,roc_auc_minus_logistic_low,roc_auc_minus_logistic_high,pr_auc_minus_logistic,pr_auc_minus_logistic_low,pr_auc_minus_logistic_high
+logistic,0.5,0.7455,0.6133,0.1354,0.2219,0.7135,0.4715,5394,174,1762,276,0.6991,0.7267,,,,,,
+random_forest,0.5,0.7215,0.48,0.4701,0.475,0.7254,0.4919,4530,1038,1080,958,0.7122,0.7367,0.0119,0.0042,0.0192,0.0204,0.0065,0.0335
+neural_network,0.5,0.746,0.5651,0.2257,0.3226,0.7279,0.4878,5214,354,1578,460,0.7139,0.7403,0.0144,0.0083,0.0213,0.0162,0.0041,0.028

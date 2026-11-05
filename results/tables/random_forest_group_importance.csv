@@ -1,0 +1,5 @@
+group,pr_auc_drop,std
+B_river_situation,0.15011,0.00653
+C_betting_history,0.07474,0.00364
+D_board,0.03039,0.0055
+A_bet_size,0.0201,0.00476

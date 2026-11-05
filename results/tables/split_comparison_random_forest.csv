@@ -1,0 +1,5 @@
+evaluation,n,roc_auc,roc_auc_low,roc_auc_high
+player-disjoint split: all validation,7606,0.7254,0.7122,0.7367
+hand-only split: all validation,7764,0.7094,0.6966,0.7224
+hand-only split: bettors seen in training,4998,0.7066,0.6909,0.7223
+hand-only split: bettors unseen in training,2766,0.7145,0.6912,0.7355

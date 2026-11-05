@@ -1,0 +1,5 @@
+labels,n,bluff_share,roc_auc_no_board,pr_auc_no_board,roc_auc_with_board,pr_auc_with_board
+Strict (0.25 / 0.90),5819,0.275,0.723,0.494,0.74,0.511
+Primary (0.35 / 0.85),7606,0.268,0.702,0.462,0.722,0.484
+Loose (0.50 / 0.80),9517,0.302,0.693,0.501,0.711,0.519
+Uniform range (0.35 / 0.85),7981,0.195,0.683,0.34,0.72,0.379

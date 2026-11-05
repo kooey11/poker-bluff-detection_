@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Data can be re-created with src/download_data.py
+data/raw/
+data/interim/
+data/processed/
+
+# Large trained models
+models/**/*.pt
+models/**/*.joblib
+
+# Generated predictions can be rebuilt with run_pipeline.sh
+results/predictions/*.parquet
