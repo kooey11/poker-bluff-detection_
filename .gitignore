@@ -16,3 +16,8 @@ models/**/*.joblib
 
 # Generated predictions can be rebuilt with run_pipeline.sh
 results/predictions/*.parquet
+
+# Local-only notes, not tracked
+docs/*
+!docs/pilot_files.csv
+presentation/

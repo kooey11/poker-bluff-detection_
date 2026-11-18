@@ -8,10 +8,7 @@ bets in No-Limit Texas Hold'em, using only information observable to an opposing
 **Result:** among river bets that reached showdown, the primary model separates proxy bluffs from
 value bets with test ROC-AUC 0.702 (95% CI 0.687-0.715). That is well above chance but far from
 reliable, and it is not a measure of player intent. See
-[results/tables/final_model_comparison.md](results/tables/final_model_comparison.md) and
-[docs/limitations.md](docs/limitations.md).
-
-See [docs/implementation_checklist.md](docs/implementation_checklist.md).
+[results/tables/final_model_comparison.md](results/tables/final_model_comparison.md).
 
 Each example is one river bet or raise, labeled 1 for bluff and 0 for value. Labels are
 rule-based proxies built from revealed hole cards, and those cards are never model inputs.
@@ -19,8 +16,8 @@ rule-based proxies built from revealed hole cards, and those cards are never mod
 ## Data
 
 [Poker Hand Histories](https://zenodo.org/records/17136841) (CC BY 4.0): real 2009 online
-hands from HandHQ, plus 10,000 Pluribus hands as a selection-bias check. See
-[docs/data_source.md](docs/data_source.md). Raw data is not committed to Git.
+hands from HandHQ, plus 10,000 Pluribus hands as a selection-bias check. Raw data is not
+committed to Git.
 
 ## Setup
 
@@ -89,7 +86,6 @@ The pilot analysis and selection-bias table are reproduced with `python -m src.p
 |---|---|
 | `src/` | Pipeline code |
 | `tests/` | Automated tests. Synthetic hands are used here only |
-| `docs/` | Data source, labeling method, features, methodology, limitations, paper materials, AI usage |
-| `presentation/` | Presentation outline |
+| `docs/pilot_files.csv` | Pilot files used to set the label cutoffs, kept out of the final dataset |
 | `data/` | Raw, interim and processed data (not committed) |
 | `results/` | Generated tables, figures and predictions |
