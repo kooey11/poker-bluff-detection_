@@ -20,4 +20,5 @@ results/predictions/*.parquet
 # Local-only notes, not tracked
 docs/*
 !docs/pilot_files.csv
+!docs/ai_usage.md
 presentation/

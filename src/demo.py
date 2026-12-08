@@ -74,7 +74,8 @@ def main() -> None:
     print("Primary model: neural network without board features")
     print(f"Decision threshold, chosen on validation data: {threshold:.2f}")
     print("Labels are proxies based on hand strength, not known player intent.")
-    print("The board is shown for context. This model does not use it, for reasons in docs/limitations.md.")
+    print("The board is shown for context. This model does not use it,")
+    print("because board features predict our labels even from random hole cards.")
     picks = np.random.default_rng(args.seed).choice(len(test.y), size=args.n, replace=False)
     correct = 0
     for number, index in enumerate(picks, 1):
