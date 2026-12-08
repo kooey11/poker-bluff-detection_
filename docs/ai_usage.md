@@ -8,7 +8,7 @@ the main model) and reviewed the results.
 
 **What AI did:** We used AI tools to clarify concepts and brainstorm approaches. They also
 assisted with coding, testing, running experiments, and drafting the paper and slides. The
-team is responsible for the final project. Every AI-generated code file says so in its header.
+team is responsible for the final project.
 
 All numbers in the results come from running this code on the real data. None were
 typed in by hand.
