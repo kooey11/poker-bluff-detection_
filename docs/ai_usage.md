@@ -8,7 +8,7 @@ the main model) and reviewed the results.
 
 **What AI did:** We used AI tools to clarify concepts and brainstorm approaches. They also
 assisted with coding, testing, running experiments, and drafting the paper and slides. The
-team is responsible for the final project.
+team is responsible for the final project. Every AI-generated code file says so in its header.
 
 **Code credit:** The code in `src/` and `tests/`, `notebooks/exploratory_analysis.ipynb`
 and `run_pipeline.sh` was generated with Claude Code (Claude Opus 5.5), working from our
