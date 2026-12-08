@@ -27,7 +27,7 @@ done
 "$PYTHON" -m src.label_control
 "$PYTHON" -m src.check_shuffled_labels
 "$PYTHON" -m src.run_experiments --stage validation
-"$PYTHON" -m src.run_experiments --stage test
+"$PYTHON" -m src.run_experiments --stage test --allow-rerun
 "$PYTHON" -m src.make_figures
 "$PYTHON" -m src.save_primary_model
 "$PYTHON" -m pytest tests -q
