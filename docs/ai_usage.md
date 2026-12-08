@@ -10,5 +10,9 @@ the main model) and reviewed the results.
 assisted with coding, testing, running experiments, and drafting the paper and slides. The
 team is responsible for the final project.
 
+**Code credit:** The code in `src/` and `tests/`, `notebooks/exploratory_analysis.ipynb`
+and `run_pipeline.sh` was generated with Claude Code (Claude Opus 5.5), working from our
+requirements and decisions.
+
 All numbers in the results come from running this code on the real data. None were
 typed in by hand.
